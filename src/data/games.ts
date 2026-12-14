@@ -78,4 +78,14 @@ export const GAMES: Game[] = [
     iconPath: 'games/twelve-janggi.svg',
     status: 'live',
   },
+  {
+    id: 'daifugo',
+    name: '대부호',
+    summary: '같은 숫자를 더 세게 내거나 패스하며 먼저 손패를 비우는 트럼프 계급 카드놀이. 난이도별 AI와 3~6명 온라인 대전',
+    tags: ['솔로 AI', '온라인 멀티'],
+    liveUrl: 'https://khkim3115.github.io/Daifugo/',
+    repoUrl: 'https://github.com/khkim3115/Daifugo',
+    iconPath: 'games/daifugo.svg',
+    status: 'live',
+  },
 ];
